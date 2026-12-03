@@ -71,7 +71,7 @@ These papers define the SSM lineage, Mamba backbone, and TSA baselines used thro
 | [N-HiTS: Neural Hierarchical Interpolation](https://arxiv.org/abs/2201.12886) | 2023 | Multi-rate baseline | AAAI | [Code](https://github.com/Nixtla/neuralforecast) |
 | [TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis](https://arxiv.org/abs/2210.02186) | 2023 | Cross-task 2D temporal baseline | ICLR | [Code](https://github.com/thuml/TimesNet) |
 | [CSDI: Conditional Score-based Diffusion for TS Imputation](https://arxiv.org/abs/2107.03502) | 2021 | Diffusion imputation baseline | NeurIPS | [Code](https://github.com/ermongroup/CSDI) |
-| [RevIN: Reversible Instance Normalization](https://arxiv.org/abs/2103.01098) | 2022 | RevIN normalization | ICLR | [Code](https://github.com/ts-kim/RevIN) |
+| [RevIN: Reversible Instance Normalization](https://openreview.net/forum?id=cGDAkQo1C0p) | 2022 | RevIN normalization | ICLR | [Code](https://github.com/ts-kim/RevIN) |
 
 ## Surveyed Mamba-TSA Models
 
@@ -85,26 +85,22 @@ The *pure* pattern uses Mamba blocks as the sole mixing layer, handling temporal
 
 | Method | Year | Design | Task | Domain | Data Shape | Repository |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DeMa](https://arxiv.org/abs/2509.13388) | 2026 | dual-path delay-aware | Multi-Task | General | multivariate | – (announced) |
-| [Mamba+UQ](https://doi.org/10.1088/2632-2153/adec3b) | 2025 | patch + UQ head | Forecast | General | multivariate | [Code](https://github.com/PengchengWeifr/Mamba_TSF_UQ) |
+| [Mamba+UQ](https://arxiv.org/abs/2503.10873) | 2025 | twin-Mamba NLL heads | Forecast | General | multivariate | [Code](https://github.com/PessoaP/Mamba-ProbTSF) |
 | [PowerMamba](https://arxiv.org/abs/2412.06112) | 2025 | dual-Mamba forward | Forecast | Energy | multivariate | [Code](https://github.com/alimenati/PowerMamba) |
-| [MAC2STI](https://doi.org/10.1016/j.knosys.2025.115301) | 2025 | cluster-aware S6 | Imputation | Traffic / ST | spatio-temporal graph | – (announced) |
-| [RadMamba](https://arxiv.org/abs/2502.21099) | 2025 | Doppler patch + Mamba | Class. | Radar / HAR | univariate | – (announced) |
+| [MAC2STI](https://doi.org/10.1007/s40747-025-02130-1) | 2026 | cluster-aware S6 | Imputation | Traffic / ST | spatio-temporal graph | – (announced) |
+| [RadMamba](https://doi.org/10.1109/trs.2025.3648848) | 2025 | Doppler patch + Mamba | Class. | Radar / HAR | univariate | [Code](https://github.com/lab-emi/AIRHAR) |
 | [RLMamba](https://doi.org/10.1016/j.eswa.2025.127362) | 2025 | residual-learning stack | Forecast | General | multivariate | – (announced) |
-| [SAMBA-EEG](https://arxiv.org/abs/2510.20772) | 2025 | differential Mamba | Class. | Healthcare / EEG | multivariate | – (announced) |
 | [S-Mamba](https://arxiv.org/abs/2403.11144) | 2024 | channel-token forward | Forecast | General | multivariate | [Code](https://github.com/wzhwzhwzh0921/S-D-Mamba) |
 | [MambaTS](https://arxiv.org/abs/2405.16440) | 2024 | pointwise VAST scan | Forecast | General | multivariate | [Code](https://github.com/XiudingCai/MambaTS-pytorch) |
-| [SAMBA](https://arxiv.org/abs/2408.12068) | 2024 | channel-token gate-free | Forecast | General | multivariate | [Code](https://github.com/mshliang/SAMBA) |
-| [DTMamba](https://arxiv.org/abs/2405.07022) | 2024 | patch dual-twin scan | Forecast | General | multivariate | [Code](https://github.com/lizyelon/DTMamba) |
+| [DTMamba](https://arxiv.org/abs/2405.07022) | 2024 | patch dual-twin scan | Forecast | General | multivariate | – (announced) |
 | [TimeMachine](https://arxiv.org/abs/2403.09898) | 2024 | 4-branch multi-rate | Forecast | General | multivariate | [Code](https://github.com/Atik-Ahamed/TimeMachine) |
-| [SiMBA-TS](https://ieeexplore.ieee.org/document/10890315) | 2024 | patch + EinFFT mixer | Forecast | General | multivariate | [Code](https://github.com/badripatro/Simba) |
+| [SiMBA-TS](https://doi.org/10.1109/icassp49660.2025.10890315) | 2024 | patch + EinFFT mixer | Forecast | General | multivariate | [Code](https://github.com/badripatro/Simba) |
 | [CMamba](https://arxiv.org/abs/2406.05316) | 2024 | patch + GDD ch. mixer | Forecast | General | multivariate | [Code](https://github.com/zclzcl0223/CMamba) |
 | [CMMamba](https://doi.org/10.1186/s40537-024-01001-9) | 2024 | bidir. + Top-K ch. mix | Forecast | General | multivariate | – (announced) |
 | [MambaStock](https://arxiv.org/abs/2402.18959) | 2024 | lightweight forward scan | Forecast | Finance | univariate | [Code](https://github.com/zshicode/MambaStock) |
 | [DGMamba](https://arxiv.org/abs/2404.07794) | 2024 | domain-gen. objective | Forecast | Domain Gen. | multivariate | [Code](https://github.com/longshaocong/DGMamba) |
 | [Mamba4Cast](https://arxiv.org/abs/2410.09385) | 2024 | Mamba-2 zero-shot | Forecast | Zero-shot | univariate | [Code](https://github.com/automl/mamba4cast) |
-| [Mentality](https://arxiv.org/abs/2408.16486) | 2024 | Mamba SSL foundation | Class. | Healthcare / EEG | multivariate | – (announced) |
-| [EHRMamba](https://arxiv.org/abs/2405.14567) | 2024 | EHR foundation | Multi-Task | Healthcare / EHR | irregular / long-context | – (announced) |
+| [EHRMamba](https://arxiv.org/abs/2405.14567) | 2024 | EHR foundation | Multi-Task | Healthcare / EHR | irregular / long-context | [Code](https://github.com/VectorInstitute/odyssey) |
 | [SpaceTime](https://arxiv.org/abs/2303.09489) | 2023 | pre-Mamba S4 backbone | Forecast | Foundation | multivariate | [Code](https://github.com/HazyResearch/spacetime) |
 
 ### Bidirectional and Multi-Directional Scans
@@ -117,22 +113,20 @@ This branch modifies Mamba's native unidirectional scan. Bidirectional scans imp
 | --- | --- | --- | --- | --- | --- | --- |
 | [BiG-Mamba](https://doi.org/10.1007/978-981-96-9946-9_26) | 2025 | graph + bidir. scan | Forecast | Traffic / ST | spatio-temporal graph | – (announced) |
 | [DMSTCI-BiMamba](https://doi.org/10.2139/ssrn.5382999) | 2025 | decomp. multi-scale bidir. | Forecast | General | multivariate | – (announced) |
-| [EEG-M²](https://arxiv.org/abs/2502.17873) | 2025 | U-shape Mamba-2 SSL | Class. | Healthcare / EEG | multivariate | [Code](https://github.com/jhong0117/EEG-M2) |
-| [FEMBA](https://arxiv.org/abs/2502.06438) | 2025 | Bi-Mamba SSL pretrain | Class. | Healthcare / EEG | multivariate | [Code](https://github.com/pulp-bio/FEMBA) |
-| [HSTM](https://arxiv.org/abs/2503.11387) | 2025 | spatial + temporal scans | Forecast | Finance | spatio-temporal graph | – (announced) |
-| [MambaAD-IoT](https://doi.org/10.1109/JIOT.2025.3540123) | 2025 | dual Bi-Mamba branches | Anomaly | IoT | multivariate | – (announced) |
-| [MambaTAD](https://arxiv.org/abs/2509.01187) | 2025 | contrastive view-discrep. | Anomaly | General | multivariate | – (announced) |
-| [ms-Mamba](https://arxiv.org/abs/2504.07654) | 2025 | multi-scale parallel | Forecast | General | multivariate | [Code](https://github.com/airin/ms-Mamba) |
-| [S²M²-ECG](https://arxiv.org/abs/2509.10672) | 2025 | multi-branch Bi-SSM | Class. | Healthcare / ECG | multivariate | – (announced) |
-| [Bi-Mamba](https://arxiv.org/abs/2404.15772) | 2024 | forward + reverse concat | Forecast | General | multivariate | [Code](https://github.com/llwwqq/Bi-Mamba) |
-| [Bi-Mamba+](https://arxiv.org/abs/2404.15772) | 2024 | concat + forget gate | Forecast | General | multivariate | [Code](https://github.com/llwwqq/Bi-Mamba-plus) |
-| [Chimera](https://arxiv.org/abs/2406.04320) | 2024 | 2D time × channel scan | Forecast | Traffic / ST | spatio-temporal graph | – (announced) |
-| [Chimera (multi-task)](https://arxiv.org/abs/2406.04320) | 2024 | 2D selective scan | Multi-Task | General | spatio-temporal graph | – (announced) |
-| [CIBGM](https://doi.org/10.1109/TIE.2025.3581279) | 2024 | forward + reverse gated | Forecast | General | multivariate | [Code](https://github.com/CIBGM/CIBGM) |
+| [EEG-M²](https://arxiv.org/abs/2502.17873) | 2025 | U-shape Mamba-2 SSL | Class. | Healthcare / EEG | multivariate | [Code](https://github.com/Emotiv/EEGM2-ICDM2025) |
+| [FEMBA](https://arxiv.org/abs/2502.06438) | 2025 | Bi-Mamba SSL pretrain | Class. | Healthcare / EEG | multivariate | [Code](https://github.com/pulp-bio/BioFoundation) |
+| [HSTM](https://arxiv.org/abs/2503.11387) | 2025 | spatial+temporal scans | Forecast | Finance | spatio-temporal graph | – (announced) |
+| [MambaAD-IoT](https://doi.org/10.1016/j.neucom.2025.131385) | 2025 | dual Bi-Mamba branches | Anomaly | IoT | multivariate | – (announced) |
+| [MambaTAD](https://doi.org/10.1109/icaibd64986.2025.11082091) | 2025 | contrastive view-discrep. | Anomaly | General | multivariate | – (announced) |
+| [ms-Mamba](https://arxiv.org/abs/2504.07654) | 2025 | multi-scale parallel | Forecast | General | multivariate | [Code](https://github.com/meric-karadag/ms-mamba) |
+| [S²M²ECG](https://arxiv.org/abs/2509.03066) | 2025 | multi-branch Bi-SSM | Class. | Healthcare / ECG | multivariate | – (announced) |
+| [Bi-Mamba+](https://arxiv.org/abs/2404.15772) | 2024 | concat + forget gate | Forecast | General | multivariate | [Code](https://github.com/Leopold2333/Bi-Mamba4TS) |
+| [Chimera](https://arxiv.org/abs/2406.04320) | 2024 | 2D time × channel scan | Multi-Task | General | spatio-temporal graph | – (announced) |
+| [CIBGM](https://doi.org/10.1109/tie.2025.3581279) | 2024 | forward+reverse gated | Forecast | General | multivariate | [Code](https://github.com/XYouZheng/CIBG-Mamba) |
 | [EEGMamba](https://arxiv.org/abs/2407.20254) | 2024 | Bi-Mamba + MoE | Class. | Healthcare / EEG | multivariate | – (announced) |
-| [Graph-Mamba (SAMBA)](https://arxiv.org/abs/2410.03707) | 2024 | graph + forward / reverse | Forecast | Finance | spatio-temporal graph | [Code](https://github.com/Ali-Meh619/SAMBA) |
-| [HARMamba](https://arxiv.org/abs/2403.20183) | 2024 | patch + Bi-Mamba | Class. | HAR / Wearable | univariate | – (announced) |
-| [Mamba-Sleep](https://arxiv.org/abs/2407.20064) | 2024 | wearable Bi-Mamba | Class. | Healthcare | univariate | – (announced) |
+| [Graph-Mamba](https://arxiv.org/abs/2410.03707) | 2024 | graph + forward/reverse | Forecast | Finance | spatio-temporal graph | [Code](https://github.com/Ali-Meh619/SAMBA) |
+| [HARMamba](https://arxiv.org/abs/2403.20183) | 2024 | patch + Bi-Mamba | Class. | HAR / Wearable | univariate | [Code](https://github.com/dianoDouble/HARMamba) |
+| [Mamba-Sleep](https://arxiv.org/abs/2412.15947) | 2024 | wearable Bi-Mamba | Class. | Healthcare | univariate | – (announced) |
 | [SpoT-Mamba](https://arxiv.org/abs/2406.11244) | 2024 | graph walks + Mamba | Forecast | Traffic / ST | spatio-temporal graph | [Code](https://github.com/bdi-lab/SpoT-Mamba) |
 
 ### Hybrid Architectures
@@ -143,37 +137,39 @@ Hybrid models combine Mamba with modules that compensate for known weaknesses of
 
 | Method | Year | Design | Task | Domain | Data Shape | Repository |
 | --- | --- | --- | --- | --- | --- | --- |
-| [1D-CNN-ECG-Mamba](https://doi.org/10.1109/TIM.2025.3540123) | 2025 | 1D-CNN + Mamba | Class. | Healthcare / ECG | multivariate | – (announced) |
-| [AFFiRM](https://doi.org/10.1609/AAAI.V39I20.35463) | 2025 | patch + adaptive Fourier | Forecast | Climate | multivariate | [Code](https://github.com/congyutao0725/AFFIRM) |
+| [DeMa](https://arxiv.org/abs/2601.05527) | 2026 | Fourier filt. + delay-attn. | Multi-Task | General | multivariate | – (announced) |
+| [1D-CNN-ECG-Mamba](https://arxiv.org/abs/2510.13046) | 2025 | 1D-CNN + Mamba | Class. | Healthcare / ECG | multivariate | – (announced) |
+| [Affirm](https://doi.org/10.1609/aaai.v39i20.35463) | 2025 | patch + adaptive Fourier | Forecast | Climate | multivariate | [Code](https://github.com/zjuml/Affirm) |
 | [AttMamba](https://arxiv.org/abs/2504.02013) | 2025 | patch + adaptive pool. | Forecast | General | multivariate | – (announced) |
-| [CMDMamba](https://doi.org/10.3389/frai.2025.1599799) | 2025 | patch + dual CNN | Forecast | Finance | multivariate | [Code](https://github.com/JadenZheng/CMDMamba) |
-| [DIMformer](https://doi.org/10.1109/ACCESS.2025.3645346) | 2025 | channel-token + lin. attn. | Forecast | General | multivariate | – (announced) |
-| [FAIM](https://arxiv.org/abs/2509.20772) | 2025 | Fourier filt. + Mamba | Class. | General | multivariate | [Code](https://github.com/zhangda1018/FAIM) |
-| [HyMaTE](https://doi.org/10.1145/3765612.3767245) | 2025 | event-token + ch. Transf. | Forecast | Healthcare | irregular / long-context | [Code](https://github.com/healthylaife/HyMaTE) |
+| [CMDMamba](https://doi.org/10.3389/frai.2025.1599799) | 2025 | patch + dual CNN | Forecast | Finance | multivariate | [Code](https://github.com/weibaozhong/CMDMamba) |
+| [DIMformer](https://doi.org/10.1109/access.2025.3645346) | 2025 | channel-token + lin. attn. | Forecast | General | multivariate | – (announced) |
+| [FAIM](https://arxiv.org/abs/2512.07858) | 2025 | Fourier filt. + Mamba | Class. | General | multivariate | – (announced) |
+| [HyMaTE](https://arxiv.org/abs/2509.24118) | 2025 | event-token + ch. Transf. | Forecast | Healthcare | irregular / long-context | [Code](https://github.com/healthylaife/HyMaTE) |
 | [KARMA](https://arxiv.org/abs/2506.08939) | 2025 | patch + MLP + STL | Forecast | General | multivariate | [Code](https://github.com/yedadasd/KARMA) |
-| [MAAT](https://arxiv.org/abs/2502.10000) | 2025 | Mamba + sparse attn. | Anomaly | General | multivariate | [Code](https://github.com/mtxslab/MAAT) |
-| [RefiDiff](https://arxiv.org/abs/2509.01851) | 2025 | local-ML + Mamba diff. | Imputation | General | irregular / long-context | [Code](https://github.com/AtikAhamed/RefiDiff) |
-| [SCMDI](https://doi.org/10.1016/j.eswa.2025.127362) | 2025 | Mamba + causal diffusion | Imputation | IoT | multivariate | – (announced) |
-| [ss-Mamba](https://arxiv.org/abs/2510.10672) | 2025 | semantic + spline KAN | Multi-Task | Foundation | multivariate | – (announced) |
-| [SSD-TS / DiffImp](https://arxiv.org/abs/2410.13338) | 2025 | Bi-Mamba + diffusion | Imputation | General | multivariate | [Code](https://github.com/HFAiLab/SSD-TS) |
-| [ST-MambaSync](https://arxiv.org/abs/2404.15899) | 2025 | bidir. + ST-Transformer | Forecast | Traffic / ST | spatio-temporal graph | [Code](https://github.com/superca729/ST-MAMBASYNC) |
-| [TSCMamba](https://arxiv.org/abs/2406.04419) | 2025 | wavelet multi-view + Mamba | Class. | General | multivariate | [Code](https://github.com/AtikAhamed/TSCMamba) |
+| [MAAT](https://arxiv.org/abs/2502.07858) | 2025 | Mamba + sparse attn. | Anomaly | General | multivariate | [Code](https://github.com/ilyesbenaissa/MAAT) |
+| [MambaDiffTS](https://doi.org/10.1016/j.engappai.2025.112525) | 2025 | Mamba enc. + diff. dec. | Forecast | General | multivariate | – (announced) |
+| [RefiDiff](https://arxiv.org/abs/2505.14451) | 2026 | local-ML + Mamba diff. | Imputation | General | irregular / long-context | [Code](https://github.com/Atik-Ahamed/RefiDiff) |
+| [SCMDI](https://doi.org/10.1109/jiot.2025.3590470) | 2025 | Mamba + causal diffusion | Imputation | IoT | multivariate | – (announced) |
+| [ss-Mamba](https://arxiv.org/abs/2506.14802) | 2025 | semantic + spline KAN | Multi-Task | Foundation | multivariate | – (announced) |
+| [SSD-TS / DiffImp](https://arxiv.org/abs/2410.13338) | 2025 | Bi-Mamba + diffusion | Imputation | General | multivariate | [Code](https://github.com/decisionintelligence/SSD-TS) |
+| [SAMBA-EEG](https://arxiv.org/abs/2511.18571) | 2025 | 1D-CNN + diff. Mamba-2 | Class. | Healthcare / EEG | multivariate | [Code](https://github.com/Jiazhen-Hong/SAMBA) |
+| [ST-MambaSync](https://doi.org/10.1016/j.inffus.2024.102872) | 2025 | bidir. + ST-Transformer | Forecast | Traffic / ST | spatio-temporal graph | [Code](https://github.com/superca729/ST-MAMBASYNC) |
+| [TSCMamba](https://arxiv.org/abs/2406.04419) | 2025 | wavelet multi-view + Mamba | Class. | General | multivariate | [Code](https://github.com/Atik-Ahamed/TSCMamba) |
 | [BiT-MamSleep](https://arxiv.org/abs/2411.01589) | 2024 | Bi-Mamba + TRCNN | Class. | Healthcare / Sleep | multivariate | – (announced) |
 | [ECGMamba](https://arxiv.org/abs/2406.10098) | 2024 | Bi-SSM + conv | Class. | Healthcare / ECG | multivariate | – (announced) |
-| [FMamba](https://arxiv.org/abs/2407.14814) | 2024 | channel-token + fast attn. | Forecast | General | multivariate | [Code](https://github.com/XieFanrong/FMamba) |
-| [KambaAD](https://arxiv.org/abs/2410.04918) | 2024 | KAN + attention + Mamba | Anomaly | General | multivariate | – (announced) |
-| [MambaCapsule](https://arxiv.org/abs/2411.01851) | 2024 | Mamba + capsule routing | Class. | Healthcare / ECG | multivariate | – (announced) |
-| [MambaFormer](https://arxiv.org/abs/2402.04248) | 2024 | patch + interleaved Transf. | Forecast | General | multivariate | [Code](https://github.com/Alexia-Jolicoeur-Martineau/Mamba) |
-| [MambaMixer](https://arxiv.org/abs/2403.19888) | 2024 | patch + MLP-Mixer | Forecast | Energy | multivariate | [Code](https://github.com/behrouzs/MambaMixer) |
-| [MambaMixer (multi-task)](https://arxiv.org/abs/2403.19888) | 2024 | token + channel sel. MLP | Multi-Task | General | multivariate | [Code](https://github.com/behrouzs/MambaMixer) |
-| [MAT](https://arxiv.org/abs/2409.08530) | 2024 | patch + Transformer | Forecast | Climate | multivariate | [Code](https://github.com/mwxinnn/MAT) |
+| [FMamba](https://arxiv.org/abs/2407.14814) | 2024 | channel-token + fast attn. | Forecast | General | multivariate | – (announced) |
+| [KambaAD](https://openreview.net/forum?id=XmnTfSX5Az) | 2024 | KAN + attention + Mamba | Anomaly | General | multivariate | – (announced) |
+| [MambaCapsule](https://arxiv.org/abs/2407.20893) | 2026 | Mamba + capsule routing | Class. | Healthcare / ECG | multivariate | – (announced) |
+| [MambaFormer](https://arxiv.org/abs/2402.04248) | 2024 | patch + interleaved Transf. | Forecast | General | multivariate | [Code](https://github.com/krafton-ai/mambaformer-icl) |
+| [Mentality](https://arxiv.org/abs/2509.02746) | 2024 | U-Net CNN + Mamba SSL | Class. | Healthcare / EEG | multivariate | – (announced) |
+| [MambaMixer](https://arxiv.org/abs/2403.19888) | 2024 | token+channel sel. MLP | Multi-Task | General | multivariate | – (announced) |
+| [MAT](https://arxiv.org/abs/2409.08530) | 2024 | patch + Transformer | Forecast | Climate | multivariate | – (announced) |
 | [MSSC-BiMamba](https://arxiv.org/abs/2405.20142) | 2024 | Bi-Mamba + ECA | Class. | Healthcare / Sleep | multivariate | – (announced) |
 | [NeuroNet](https://arxiv.org/abs/2404.17585) | 2024 | Mamba SSL hybrid | Class. | Healthcare / EEG | multivariate | – (announced) |
-| [SiMBA](https://arxiv.org/abs/2403.15360) | 2024 | patch + EinFFT | Forecast | General | multivariate | [Code](https://github.com/badripatro/Simba) |
-| [SiMBA (multi-task)](https://arxiv.org/abs/2403.15360) | 2024 | Mamba + EinFFT | Multi-Task | General | multivariate | [Code](https://github.com/badripatro/Simba) |
+| [SiMBA](https://arxiv.org/abs/2403.15360) | 2024 | patch + EinFFT mixer | Multi-Task | General | multivariate | [Code](https://github.com/badripatro/Simba) |
 | [SST](https://arxiv.org/abs/2404.14757) | 2024 | patch + MoE Transformer | Forecast | General | multivariate | [Code](https://github.com/XiongxiaoXu/SST) |
-| [TIMBA](https://arxiv.org/abs/2410.05916) | 2024 | Bi-Mamba + diffusion + GNN | Imputation | Traffic / ST | spatio-temporal graph | [Code](https://github.com/javiersolisgarcia/TIMBA) |
-| [UmambaTSF](https://arxiv.org/abs/2410.11278) | 2024 | patch + U-Net / CNN | Forecast | General | multivariate | [Code](https://github.com/lianghao228/UmambaTSF) |
+| [TIMBA](https://arxiv.org/abs/2410.05916) | 2024 | Bi-Mamba + diffusion + GNN | Imputation | Traffic / ST | spatio-temporal graph | – (announced) |
+| [UmambaTSF](https://arxiv.org/abs/2410.11278) | 2024 | patch + U-Net/CNN | Forecast | General | multivariate | – (announced) |
 
 ## Application Domains
 
@@ -181,13 +177,13 @@ Beyond the per-architecture organization, surveyed methods cluster around **seve
 
 | Domain | Representative Methods | Notes |
 | --- | --- | --- |
-| Healthcare and clinical monitoring | EHRMamba, HyMaTE, EEGMamba, FEMBA, EEG-M², MambaSleep, ECGMamba, MSSC-BiMamba, Mentality | Long, multi-channel biosignals; irregular sampling and EHR streams; foundation pretraining maturing for EEG |
-| Energy and electricity | S-Mamba, CMamba, Bi-Mamba+, KARMA, MAT, PowerMamba, MambaMixer (energy) | High-channel grids (Electricity *C*=321); STL/Fourier hybrids when load is decomposable |
+| Healthcare and clinical monitoring | EHRMamba, HyMaTE, EEGMamba, FEMBA, EEG-M², Mamba-Sleep, ECGMamba, MSSC-BiMamba, Mentality | Long, multi-channel biosignals; irregular sampling and EHR streams; foundation pretraining maturing for EEG |
+| Energy and electricity | S-Mamba, CMamba, Bi-Mamba+, KARMA, MAT, PowerMamba, MambaMixer | High-channel grids (Electricity *C*=321); STL/Fourier hybrids when load is decomposable |
 | Traffic and spatio-temporal mobility | Chimera, ST-MambaSync, SpoT-Mamba, BiG-Mamba, MAC2STI, TIMBA | PEMS / road-network data; factorized, 2D, and graph-walk scans |
-| Climate and weather | MAT, AFFiRM, KARMA, CDTF-Mamba | Narrow-band frequency structure favors Fourier hybrids |
+| Climate and weather | MAT, Affirm, KARMA | Narrow-band frequency structure favors Fourier hybrids |
 | Finance | MambaStock, CMDMamba, HSTM, Graph-Mamba | Channel-independent backbones with per-stock graph overlays |
-| Activity recognition and sensors | HARMamba, RadMamba, MambaSleep | Short-window multivariate; edge-deployed inference |
-| Cross-domain and foundation-scale | Mamba4Cast, SpaceTime, DGMamba, FedRMamba, ss-Mamba, EHRMamba | Synthetic pretraining, zero-shot transfer (GIFT-Eval), federated / domain-generalized variants |
+| Activity recognition and sensors | HARMamba, RadMamba, Mamba-Sleep | Short-window multivariate; edge-deployed inference |
+| Cross-domain and foundation-scale | Mamba4Cast, SpaceTime, DGMamba, ss-Mamba, EHRMamba | Synthetic pretraining, zero-shot transfer (GIFT-Eval), domain-generalized variants |
 
 <!-- ## Performance Comparison
 
@@ -296,7 +292,7 @@ Reported MSE / MAE of Mamba time-series methods on the standard long-term multiv
 | [Weather](https://www.bgc-jena.mpg.de/wetter/) | Forecasting | Climate | 52,696 | 21 | 10m |
 | [Solar-Energy](https://github.com/laiguokun/multivariate-time-series-data) | Forecasting | Energy | 52,560 | 137 | 10m |
 | [ILI](https://www.cdc.gov/flu/weekly/) | Forecasting | Health | 966 | 7 | 1w |
-| [PEMS04 / PEMS08](https://github.com/guoshnBJTU/ASTGCN/tree/master/data) | Forecasting | Traffic | 16,992–17,856 | 170–307 | 5m |
+| [PEMS04 / PEMS08](https://github.com/guoshnBJTU/ASTGNN/tree/main/data) | Forecasting | Traffic | 16,992–17,856 | 170–307 | 5m |
 | [Exchange-Rate](https://github.com/laiguokun/multivariate-time-series-data) | Forecasting | Finance | 7,588 | 8 | 1d |
 | [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval) | Forecasting (zero-shot) | Multi-domain | varies | varies | varies |
 | [Monash Forecasting Repository](https://forecastingdata.org/) | Forecasting (multi-domain) | Multi-domain | varies | varies | varies |

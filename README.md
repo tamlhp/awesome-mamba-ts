@@ -160,7 +160,7 @@ Hybrid models combine Mamba with modules that compensate for known weaknesses of
 | [FMamba](https://arxiv.org/abs/2407.14814) | 2024 | channel-token + fast attn. | Forecast | General | multivariate | – (announced) |
 | [KambaAD](https://openreview.net/forum?id=XmnTfSX5Az) | 2024 | KAN + attention + Mamba | Anomaly | General | multivariate | – (announced) |
 | [MambaCapsule](https://arxiv.org/abs/2407.20893) | 2026 | Mamba + capsule routing | Class. | Healthcare / ECG | multivariate | – (announced) |
-| [MambaFormer](https://arxiv.org/abs/2402.04248) | 2024 | patch + interleaved Transf. | Forecast | General | multivariate | [Code](https://github.com/krafton-ai/mambaformer-icl) |
+| [MambaFormer](https://arxiv.org/abs/2404.14757v1) | 2024 | pointwise + interleaved Transf. | Forecast | General | multivariate | [Code](https://github.com/XiongxiaoXu/SST) |
 | [Mentality](https://arxiv.org/abs/2509.02746) | 2024 | U-Net CNN + Mamba SSL | Class. | Healthcare / EEG | multivariate | – (announced) |
 | [MambaMixer](https://arxiv.org/abs/2403.19888) | 2024 | token+channel sel. MLP | Multi-Task | General | multivariate | – (announced) |
 | [MAT](https://arxiv.org/abs/2409.08530) | 2024 | patch + Transformer | Forecast | Climate | multivariate | – (announced) |
